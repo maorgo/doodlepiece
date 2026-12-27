@@ -1,0 +1,31 @@
+// Text that the scripts add to the page. Everything else is written directly in index.html and he.html.
+const STRINGS = {
+  en: {
+    before: 'Drawing',
+    after: 'Puzzle',
+    compare: label => `Compare ${label} with the finished puzzle`,
+    position: percent => `${percent}% drawing`,
+    fileAdded: name => `${name} added. Tap to change it.`,
+    fileType: 'Please choose a photo: JPG, PNG or HEIC.',
+    fileSize: 'That photo is over 15 MB. Please choose a smaller one.',
+    sending: 'Sending…',
+    sendFailed: "Something went wrong and your drawing wasn't sent. Please try again in a moment.",
+    askTitle: 'A drawing, please!',
+    askMessage: "Hi! I'd love to turn one of the kids' drawings into a puzzle. Could you send me a clear photo of one?",
+    askCopied: 'Message copied. Paste it into a chat with the parents.',
+  },
+  he: {
+    before: 'ציור',
+    after: 'פאזל',
+    compare: label => `השוואה בין ${label} לפאזל המוכן`,
+    position: percent => `${percent}% ציור`,
+    fileAdded: name => `הקובץ \u2068${name}\u2069 נוסף. לחצו כדי להחליף.`,
+    fileType: 'נא לבחור תמונה: JPG, PNG או HEIC.',
+    fileSize: 'התמונה גדולה מ־15MB. נא לבחור תמונה קטנה יותר.',
+    sending: 'שולחים…',
+    sendFailed: 'משהו השתבש והציור לא נשלח. נסו שוב בעוד רגע.',
+    askTitle: 'אפשר ציור?',
+    askMessage: 'היי! בא לי להפוך ציור של הילדים לפאזל. תוכלו לשלוח לי תמונה ברורה של אחד הציורים?',
+    askCopied: 'ההודעה הועתקה. הדביקו אותה בצ׳אט עם ההורים.',
+  },
+}[document.documentElement.lang === 'he' ? 'he' : 'en'];

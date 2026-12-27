@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doodlepiece · הציור שלהם. קם לחיים.</title>
+  <meta name="description" content="הופכים ציור של הילדים או הנכדים לפאזל מודפס בתלת־ממד, יחיד ומיוחד. תצוגה מקדימה חינם לפני התשלום.">
+  <meta name="theme-color" content="#FBF7F2">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="he" href="he.html">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:title" content="הציור שלהם. קם לחיים.">
+  <meta property="og:description" content="הופכים ציור של ילד לפאזל מודפס בתלת־ממד, היחיד מסוגו בעולם. תצוגה מקדימה חינם לפני התשלום.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Assistant:wght@400;600;700&family=Caveat:wght@600&family=Cormorant+Garamond:wght@500;600&family=Frank+Ruhl+Libre:wght@500;700&display=swap">
+  <link rel="stylesheet" href="tailwind.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="strings.js" defer></script>
+  <script src="art.js" defer></script>
+  <script src="order.js" defer></script>
+</head>
+
+<body class="bg-canvas text-ink font-body text-lg leading-relaxed pb-24 md:pb-0">
+  <a href="#main" class="skip-link">דילוג לתוכן</a>
+
+  <!-- Icon sprite: every icon is defined once and reused with <use href="#i-...">. -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M4 7h4a2 2 0 1 1 4 0h4v4a2 2 0 1 1 0 4v4h-4a2 2 0 1 0-4 0H4v-4a2 2 0 1 0 0-4z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.8 3.2 7.4 8 8-4.8.6-7.4 3.2-8 8-.6-4.8-3.2-7.4-8-8 4.8-.6 7.4-3.2 8-8z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8C10 4 6.5 4.5 7.5 7 8 8 12 8 12 8zM12 8c2-4 5.5-3.5 4.5-1C16 8 12 8 12 8z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14zM5 19l8-8"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3zM12 10v4M12 17.5v.01"/></symbol>
+  </svg>
+
+  <header class="sticky top-0 z-30 bg-canvas/90 backdrop-blur border-b border-ink/10">
+    <div class="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between gap-4">
+      <a href="#main" class="font-display text-3xl font-semibold flex items-center gap-2" lang="en" dir="ltr">
+        <svg class="icon text-gold-deep" aria-hidden="true"><use href="#i-puzzle"/></svg> Doodlepiece
+      </a>
+      <nav aria-label="ניווט ראשי" class="hidden md:flex items-center gap-8 font-semibold">
+        <a href="#how" class="hover:text-gold-deep">איך זה עובד</a>
+        <a href="#examples" class="hover:text-gold-deep">דוגמאות</a>
+        <a href="#faq" class="hover:text-gold-deep">שאלות נפוצות</a>
+      </nav>
+      <div class="flex items-center gap-5">
+        <a href="index.html" lang="en" hreflang="en" class="font-semibold hover:text-gold-deep">English</a>
+        <div class="hidden sm:block"><a href="#order" class="btn btn-primary btn-sm">העלאת ציור</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <div class="hero-wash">
+      <section class="mx-auto max-w-6xl px-5 pt-12 pb-20 md:pt-20 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="badge"><svg class="icon icon-sm text-gold-deep" aria-hidden="true"><use href="#i-spark"/></svg> יחיד ומיוחד, בדיוק כמוהם</p>
+          <h1 class="font-display font-semibold text-6xl md:text-7xl leading-[1.1] mt-6">
+            הציור שלהם.<br><span class="scribble">קם לחיים.</span>
+          </h1>
+          <p class="mt-6 text-xl text-ink-soft max-w-prose">
+            שלחו לנו ציור של הילדים או הנכדים שלכם, ואנחנו נהפוך אותו לפאזל מודפס בתלת־ממד שאפשר להחזיק ביד,
+            לשחק בו ולשמור לשנים. היחיד מסוגו בעולם.
+          </p>
+          <div class="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <a href="#order" class="btn btn-primary">הפכו ציור לתלת־ממד <span aria-hidden="true">←</span></a>
+            <a href="#how" class="font-semibold underline underline-offset-4 decoration-1 decoration-gold hover:text-gold-deep">איך זה עובד?</a>
+          </div>
+          <ul class="promises mt-9 grid grid-cols-2 gap-x-6 gap-y-2 text-base font-semibold" aria-label="ההבטחות שלנו">
+            <li>תצוגה מקדימה חינם לפני התשלום</li>
+            <li><span>החל מ־<span data-min-price></span></span></li>
+            <li>נשלח תוך 7 ימים</li>
+            <li>לא אהבתם? נכין מחדש</li>
+          </ul>
+        </div>
+        <figure>
+          <div class="ba shadow-2xl shadow-ink/20" data-art="house" data-label="ציור של בית"></div>
+          <figcaption class="font-hand text-3xl text-ink-soft mt-4 text-center">גררו וראו איך ציור הופך לצעצוע</figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <!-- ===== Uniqueness band ===== -->
+    <section class="bg-ink text-white" aria-label="יחיד ומיוחד">
+      <div class="mx-auto max-w-6xl px-5 py-14 text-center">
+        <span class="block mx-auto mb-6 h-px w-16 bg-gold" aria-hidden="true"></span>
+        <p class="font-display text-4xl md:text-5xl font-semibold">לאף אחד אחר בעולם אין את הפאזל הזה.</p>
+        <p class="mt-4 text-white/85">מודפס פעם אחת, בשביל ילד אחד. לעולם לא נמכור את העיצוב שוב.</p>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section id="how" class="mx-auto max-w-6xl px-5 py-24">
+      <h2 class="section-title">איך זה עובד</h2>
+      <p class="section-sub">שלושה צעדים, בערך שתי דקות מהזמן שלכם.</p>
+      <ol class="mt-12 grid md:grid-cols-3 gap-6">
+        <li class="card card-blush">
+          <span class="step bg-white">1</span>
+          <h3>מצלמים את הציור</h3>
+          <p>כל ציור מתאים: צבעי שעווה, טושים, ואפילו זה שעל גב הקבלה מהסופר.</p>
+        </li>
+        <li class="card card-powder">
+          <span class="step bg-white">2</span>
+          <h3>מאשרים תצוגה מקדימה, חינם</h3>
+          <p>המעצבים שלנו הופכים את הציור למודל תלת־ממדי ושולחים לכם תצוגה מקדימה במייל תוך 48 שעות. משלמים רק כשאוהבים.</p>
+        </li>
+        <li class="card card-sage">
+          <span class="step bg-white">3</span>
+          <h3>הפאזל מגיע עד הבית</h3>
+          <p>מודפס, מוגמר בעבודת יד ועטוף כמתנה, עם הברכה שלכם בפנים.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== Examples ===== -->
+    <section id="examples" class="bg-powder/40 border-y border-ink/10">
+      <div class="mx-auto max-w-6xl px-5 py-24">
+        <h2 class="section-title">מדלת המקרר אל הידיים שלהם</h2>
+        <p class="section-sub">גררו כל תמונה כדי להשוות.</p>
+        <!-- Real photos: add data-before="drawing.jpg" data-after="print.jpg" to a .ba and they replace the illustration. -->
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <figure>
+            <div class="ba" data-art="cat" data-label="ציור של חתול"></div>
+            <figcaption class="mt-4 text-center"><span class="font-hand text-3xl">״החתול שלי, פיצי״</span><br><span class="text-base text-ink-soft">גודל קלאסי · 12 חלקים</span></figcaption>
+          </figure>
+          <figure>
+            <div class="ba" data-art="rocket" data-label="ציור של טיל"></div>
+            <figcaption class="mt-4 text-center"><span class="font-hand text-3xl">״טיל לבית של סבתא״</span><br><span class="text-base text-ink-soft">גודל גדול · 20 חלקים</span></figcaption>
+          </figure>
+          <figure>
+            <div class="ba" data-art="flower" data-label="ציור של פרח"></div>
+            <figcaption class="mt-4 text-center"><span class="font-hand text-3xl">״פרח בשביל אמא״</span><br><span class="text-base text-ink-soft">גודל מיני · 6 חלקים</span></figcaption>
+          </figure>
+        </div>
+        <p class="mt-10 text-center text-base text-ink-soft">אלה איורים שממחישים את הסגנון שלנו. בקרוב: תמונות של משפחות אמיתיות.</p>
+      </div>
+    </section>
+
+    <!-- ===== Benefits ===== -->
+    <section class="mx-auto max-w-6xl px-5 py-24">
+      <h2 class="section-title">לא עוד פאזל. <span class="scribble">הפאזל שלהם.</span></h2>
+      <div class="mt-12 grid md:grid-cols-2 gap-6">
+        <div class="card card-blush">
+          <span class="step bg-white"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span>
+          <h3>הדמיון שלהם, בידיים שלהם</h3>
+          <p>לראות ציור הופך לחפץ אמיתי זה קסם טהור לאמן צעיר. תתכוננו לשמוע הרבה ״אני הכנתי את זה!״</p>
+        </div>
+        <div class="card card-powder">
+          <span class="step bg-white"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+          <h3>מתנה שרק אתם יכולים לתת</h3>
+          <p>שום דבר מהמדף לא מתקרב לזה. המתנה באה מהם ומכם, ולכן היא מושלמת לסבים ולסבתות שגרים רחוק.</p>
+        </div>
+        <div class="card card-sage">
+          <span class="step bg-white"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg></span>
+          <h3>מזכרת לשנים</h3>
+          <p>ציורים דוהים ונאבדים. הדפס איכותי נשאר על המדף שנים, הרבה אחרי שהמקרר התפנה.</p>
+        </div>
+        <div class="card card-champagne">
+          <span class="step bg-white"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></span>
+          <h3>נעשה באהבה</h3>
+          <p>מודפס מ־PLA על בסיס צמחי ומוגמר בעבודת יד, הזמנה אחת בכל פעם.</p>
+        </div>
+      </div>
+      <!-- Testimonials: add real quotes here once you have them (with permission). Never invent reviews. -->
+    </section>
+
+    <!-- ===== Order ===== -->
+    <section id="order" class="bg-champagne/40 border-y border-ink/10 scroll-mt-16">
+      <div class="mx-auto max-w-3xl px-5 py-24">
+        <h2 class="section-title">בואו נהפוך את הציור למציאות</h2>
+        <p class="section-sub">קודם תצוגה מקדימה חינם. משלמים רק כשאוהבים.</p>
+
+        <form id="order-form" class="mt-12 space-y-12" novalidate>
+          <!-- Prices live ONLY in data-price (+ data-currency); order.js renders them everywhere. -->
+          <fieldset data-currency="ILS">
+            <legend class="step-legend"><span class="step bg-blush">1</span> בחרו גודל</legend>
+            <div class="mt-6 grid sm:grid-cols-3 gap-4">
+              <label class="size-card">
+                <input type="radio" name="size" value="mini" data-price="129" class="sr-only">
+                <span class="size-name">מיני</span>
+                <span class="size-meta">12 ס״מ · 6 חלקים</span>
+                <span class="size-meta">מזכרת בגודל כיס</span>
+                <span class="size-price"></span>
+              </label>
+              <label class="size-card">
+                <input type="radio" name="size" value="classic" data-price="179" class="sr-only" checked>
+                <span class="size-tag">הכי פופולרי</span>
+                <span class="size-name">קלאסי</span>
+                <span class="size-meta">18 ס״מ · 12 חלקים</span>
+                <span class="size-meta">המתנה המושלמת</span>
+                <span class="size-price"></span>
+              </label>
+              <label class="size-card">
+                <input type="radio" name="size" value="big" data-price="249" class="sr-only">
+                <span class="size-name">גדול</span>
+                <span class="size-meta">25 ס״מ · 20 חלקים</span>
+                <span class="size-meta">הכוכב של המדף</span>
+                <span class="size-price"></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend class="step-legend"><span class="step bg-powder">2</span> הוסיפו את הציור</legend>
+            <label class="dropzone mt-6">
+              <img id="drawing-preview" alt="הציור שהוספתם" hidden>
+              <span id="drawing-prompt" class="flex flex-col items-center">
+                <svg class="icon icon-lg text-gold-deep" aria-hidden="true"><use href="#i-camera"/></svg>
+                <span class="font-bold mt-2">לחצו כדי להוסיף תמונה של הציור</span>
+                <span class="text-base text-ink-soft">JPG, PNG או HEIC · עד 15MB</span>
+              </span>
+              <span id="drawing-status" class="font-bold" hidden></span>
+              <input id="drawing" name="drawing" type="file" accept="image/*,.heic,.heif" class="sr-only" required
+                aria-describedby="drawing-error" data-error="נא להוסיף תמונה של הציור.">
+            </label>
+            <p id="drawing-error" class="error" hidden></p>
+            <p class="mt-4 text-base">
+              אין לכם עדיין את הציור?
+              <button type="button" id="ask-parent" class="link-btn">בקשו מההורים לשלוח לכם</button>
+            </p>
+          </fieldset>
+
+          <fieldset class="space-y-5">
+            <legend class="step-legend"><span class="step bg-sage">3</span> בשביל מי זה?</legend>
+            <div class="pt-1">
+              <label for="child-name" class="field-label">השם הפרטי של האמן הצעיר <span class="font-normal text-ink-soft">(לא חובה)</span></label>
+              <input id="child-name" name="child_name" class="field" autocomplete="off" placeholder="למשל: נועה">
+            </div>
+            <label class="flex items-start gap-3 font-bold cursor-pointer">
+              <input id="is-gift" name="is_gift" type="checkbox" class="mt-1.5 h-5 w-5 accent-ink">
+              זו מתנה: הוסיפו ברכה ועטיפת מתנה.
+            </label>
+            <div id="gift-note-wrap" hidden>
+              <label for="gift-note" class="field-label">הברכה שלכם</label>
+              <textarea id="gift-note" name="gift_note" rows="3" class="field" maxlength="300"
+                placeholder="לאמנית האהובה שלי, באהבה, סבתא"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="space-y-5">
+            <legend class="step-legend"><span class="step bg-champagne">4</span> לאן לשלוח את התצוגה המקדימה?</legend>
+            <div class="pt-1">
+              <label for="buyer-name" class="field-label">השם שלכם</label>
+              <input id="buyer-name" name="buyer_name" class="field" autocomplete="name" required
+                aria-describedby="buyer-name-error" data-error="נא לכתוב את השם שלכם.">
+              <p id="buyer-name-error" class="error" hidden></p>
+            </div>
+            <div>
+              <label for="buyer-email" class="field-label">המייל שלכם</label>
+              <input id="buyer-email" name="buyer_email" type="email" class="field" autocomplete="email" required dir="ltr"
+                aria-describedby="buyer-email-error" data-error="נא להזין כתובת מייל תקינה כדי שנוכל לשלוח לכם את התצוגה המקדימה.">
+              <p id="buyer-email-error" class="error" hidden></p>
+            </div>
+          </fieldset>
+
+          <div class="text-center">
+            <button type="submit" class="btn btn-primary w-full sm:w-auto">קבלו תצוגה מקדימה חינם <span aria-hidden="true">←</span></button>
+            <p class="mt-3 text-base text-ink-soft">בלי תשלום עכשיו. נשלח לכם תצוגה מקדימה במייל תוך 48 שעות.</p>
+            <p id="form-error" class="error" role="alert" hidden></p>
+          </div>
+        </form>
+
+        <div id="order-success" class="card card-sage text-center mt-12" tabindex="-1" hidden>
+          <span class="step bg-white"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span>
+          <h3>קיבלנו, תודה!</h3>
+          <p>נשלח לכם את התצוגה המקדימה בתלת־ממד תוך 48 שעות. איפשהו, אמן צעיר עומד להיות גאה מאוד.</p>
+          <p id="demo-note" class="mt-4 text-base font-bold" hidden>מצב הדגמה: שום דבר לא נשלח. הגדירו את <code>formEndpoint</code> בקובץ order.js כדי לקבל הזמנות.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="mx-auto max-w-3xl px-5 py-24">
+      <h2 class="section-title">שאלות? יש לנו תשובות</h2>
+      <div class="faq mt-12 space-y-3">
+        <details>
+          <summary>אילו ציורים מתאימים?</summary>
+          <p>כמעט כולם. קווים בולטים וצורות ברורות עובדים הכי טוב. אם פרט מסוים לא יודפס היטב, המעצבים שלנו יפשטו אותו ויראו לכם בתצוגה המקדימה, לפני שמשהו מודפס.</p>
+        </details>
+        <details>
+          <summary>ממה זה עשוי?</summary>
+          <p>PLA על בסיס צמחי, מודפס בשכבות ומוגמר בעבודת יד. הוא חזק מספיק למשחק, אבל זה לא צעצוע לנשיכה.</p>
+        </details>
+        <details>
+          <summary>לאיזה גיל זה מתאים?</summary>
+          <p>מגיל 3 ומעלה. המוצר מכיל חלקים קטנים, ולכן אינו מתאים לילדים מתחת לגיל 3.</p>
+        </details>
+        <details>
+          <summary>כמה זמן זה לוקח?</summary>
+          <p>תצוגה מקדימה תוך 48 שעות. אחרי האישור שלכם אנחנו מדפיסים ושולחים תוך 7 ימים.</p>
+        </details>
+        <details>
+          <summary>ומה אם לא נאהב?</summary>
+          <p>ספרו לנו תוך 30 יום, ונכין אותו מחדש או נחזיר לכם את הכסף. בלי טפסים ובלי סיבוכים.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== Final CTA ===== -->
+    <section class="bg-blush">
+      <div class="mx-auto max-w-4xl px-5 py-20 text-center">
+        <p class="font-display text-4xl md:text-5xl font-semibold">איפשהו, על דלת של מקרר, מחכה יצירת מופת.</p>
+        <a href="#order" class="btn btn-primary mt-9">הפכו ציור לתלת־ממד <span aria-hidden="true">←</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mx-auto max-w-6xl px-5 py-10 text-base text-ink-soft flex flex-col md:flex-row gap-3 md:justify-between">
+    <p>© Doodlepiece · נעשה באהבה, ציור אחד בכל פעם.</p>
+    <p class="flex items-center gap-2"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg> חלקים קטנים. לא מתאים לילדים מתחת לגיל 3.</p>
+    <p><a href="mailto:hello@doodlepiece.example" class="underline underline-offset-4" dir="ltr">hello@doodlepiece.example</a></p>
+  </footer>
+
+  <div id="sticky-cta" class="sticky-cta">
+    <a href="#order" class="btn btn-primary w-full">הפכו ציור לתלת־ממד <span aria-hidden="true">←</span></a>
+  </div>
+</body>
+</html>
